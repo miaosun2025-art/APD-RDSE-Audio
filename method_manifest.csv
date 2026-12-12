@@ -1,0 +1,4 @@
+voicebank_demand,clean;noisy;conv_tasnet;metricgan_plus;manner;universe_plus_plus;pguse;rdse;apd_rdse
+dns2020_no_reverb,clean;noisy;metricgan_plus;manner;storm;universe_plus_plus;pguse;sgmse_plus;apd_rdse
+dns2020_with_reverb,clean;noisy;metricgan_plus;manner;storm;universe_plus_plus;pguse;sgmse_plus;apd_rdse
+dns2020_real,noisy;metricgan_plus;manner;storm;universe_plus_plus;pguse;sgmse_plus;apd_rdse
