@@ -1,5 +1,7 @@
 # APD-RDSE audio examples
 
+This work has been submitted to IEEE Transactions on Audio, Speech and Language Processing (TASLPRO) and is currently under review.
+
 Audio samples are level-matched for listening comparison. The package contains four author-confirmed examples: one VoiceBank+DEMAND example, one example for each synthetic DNS2020 condition, and one DNS2020 real-recording example. Open `index.html` locally or serve this directory as static files. These examples are illustrative supplementary material, not a formal subjective listening test.
 
 ## Dataset credits
